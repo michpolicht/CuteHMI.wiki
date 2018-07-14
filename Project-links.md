@@ -1,1 +1,0 @@
-* Project [website](http://michpolicht.github.io/CuteHMI/) at Github Pages
